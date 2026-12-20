@@ -1,0 +1,2 @@
+usuario_exemplo=aluno_teste
+token_falso=12345-ABCDE
